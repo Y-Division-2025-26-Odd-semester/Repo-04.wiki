@@ -1,1 +1,17 @@
  # TEAM INFORMATION
+
+## NEED STATEMENT : ROPE WALKING BOT
+### TEAM NUMBER-04
+
+
+
+
+### TEAM MEMBER'S DETAILS-
+
+|SL.NO|STUDENT NAME|STUDENT USN|ROLL.NO|
+|-------|--------|-------|------|
+|01.|Samiksha Bellakki|01FE25BAR048|048|
+|02.|Sana Akki|01FE25BAR049|049|
+|03.|Shrilaxmi Ambalajeri|01FE25BAR050|050|
+|04.|Lokesh Jakki|01FE25BAR015|015|
+|05.|Mrutunjaya Hiremath|01FE25BAR017|017|
