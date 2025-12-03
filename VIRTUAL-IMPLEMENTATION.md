@@ -7,15 +7,16 @@
 ## Space linkage and H-arm linkage
 
 
-![WhatsApp Image 2025-12-03 at 23 03 24_4d27e036](https://github.com/user-attachments/assets/d19f5795-3c6a-4438-a9b2-84ac4ef51256)
+![WhatsApp Image 2025-12-04 at 00 35 25_f77dc527](https://github.com/user-attachments/assets/bde2af26-2337-46c0-ba1b-17fd6dd667a2)
+
 
 ## 3D image of space and H- arm linkage
 
 
-<[WhatsApp Image 2025-12-04 at 00 22 46_d5a43da5](https://github.com/user-attachments/assets/addf6be3-af84-494e-9c8a-21df8b75592f)
+![WhatsApp Image 2025-12-04 at 00 22 46_d5a43da5](https://github.com/user-attachments/assets/addf6be3-af84-494e-9c8a-21df8b75592f)
 
 
-<[WhatsApp Image 2025-12-04 at 00 25 21_8db29a83](https://github.com/user-attachments/assets/dcb64079-4b5e-449a-ae47-a3d19cb45895)
+![WhatsApp Image 2025-12-04 at 00 25 21_8db29a83](https://github.com/user-attachments/assets/dcb64079-4b5e-449a-ae47-a3d19cb45895)
 
 ##6.3 Flow Chart
 
