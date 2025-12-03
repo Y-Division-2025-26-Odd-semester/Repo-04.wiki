@@ -30,6 +30,13 @@
 
 ![WhatsApp Image 2025-12-04 at 00 25 21_8db29a83](https://github.com/user-attachments/assets/dcb64079-4b5e-449a-ae47-a3d19cb45895)
 
+
+
+##CYLINDRICAL ROD
+<img width="1201" height="867" alt="Screenshot 2025-12-04 015306" src="https://github.com/user-attachments/assets/d068f6a4-52f5-4367-b324-e109da40ce81" />
+
+<img width="1089" height="881" alt="Screenshot 2025-12-04 015345" src="https://github.com/user-attachments/assets/a8b84648-3b1c-4b06-9e8e-5d3f3c7b6ebb" />
+
 ##6.3 Flow Chart
 
 
