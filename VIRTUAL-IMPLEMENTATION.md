@@ -15,6 +15,11 @@
 
 # 3D Modelling of Parts
 
+##FRAME 
+<img width="1191" height="926" alt="Screenshot 2025-12-04 015645" src="https://github.com/user-attachments/assets/b6f64ccc-368d-4bf6-b49d-6069f99389ef" />
+<img width="1156" height="877" alt="Screenshot 2025-12-04 015657" src="https://github.com/user-attachments/assets/46364cc7-7b3b-4215-961b-5793a8b177d1" />
+
+
 ## nuts and bolts
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5a7a2698-797e-4760-bec2-2cf6f3b6c495" />
 
