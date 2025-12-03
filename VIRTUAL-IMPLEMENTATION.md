@@ -1,6 +1,10 @@
 # 6.1 2D Modelling of the parts
 
-## nots and bolts
+## Frame
+<img width="1280" height="777" alt="image" src="https://github.com/user-attachments/assets/eb382691-aa21-4005-ba2e-b91d8552a17a" />
+
+
+## Nuts and Bolts
 
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/723e2ec8-0c91-41eb-a5c9-c06f8dcb3d81" />
 
@@ -9,6 +13,14 @@
 
 ![WhatsApp Image 2025-12-04 at 00 35 25_f77dc527](https://github.com/user-attachments/assets/bde2af26-2337-46c0-ba1b-17fd6dd667a2)
 
+# 3D Modelling of Parts
+
+## nuts and bolts
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5a7a2698-797e-4760-bec2-2cf6f3b6c495" />
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5e8864b1-1277-46e8-bf96-d398874aa157" />
+
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/6eec6a27-3ea6-4628-831a-6fd014aa72a1" />
 
 ## 3D image of space and H- arm linkage
 
