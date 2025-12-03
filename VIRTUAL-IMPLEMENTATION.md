@@ -50,6 +50,10 @@
 
 
 ***
+## DC MOTOR
+<img width="1180" height="886" alt="image" src="https://github.com/user-attachments/assets/0364c599-4261-41a3-b192-ec7b12b80849" />
+
+***
 
 
 ## NUTS AND BOLTS
@@ -64,6 +68,12 @@
 
 
 ***
+
+## GEARS
+
+
+***
+
 
 
 
