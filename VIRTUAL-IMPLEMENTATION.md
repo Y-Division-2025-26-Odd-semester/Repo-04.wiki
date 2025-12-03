@@ -1,38 +1,64 @@
-# 6.1 2D Modelling of the parts
+
+***
+
+# 6.1 2D MODELLING OF COMPONENTS
+
+
+***
+
 
 ## FRAME
 
 <img width="1280" height="777" alt="image" src="https://github.com/user-attachments/assets/eb382691-aa21-4005-ba2e-b91d8552a17a" />
 
 
+***
+
 ## Nuts and Bolts
 
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/723e2ec8-0c91-41eb-a5c9-c06f8dcb3d81" />
+
+***
+
 
 ## Space linkage and H-arm linkage
 
 
 ![WhatsApp Image 2025-12-04 at 00 35 25_f77dc527](https://github.com/user-attachments/assets/bde2af26-2337-46c0-ba1b-17fd6dd667a2)
 
+
+***
+
+
 ## CYLINDRICAL ROD 
 <img width="962" height="659" alt="image" src="https://github.com/user-attachments/assets/abb04230-c4fe-49d5-847b-3b47138ec634" />
 
 
-# 3D Modelling of Parts
+***
+
+
+
+# 3D MODELLING OF PARTS
+
+
+***
+
 
 ## FRAME
 <img width="1191" height="926" alt="Screenshot 2025-12-04 015645" src="https://github.com/user-attachments/assets/b6f64ccc-368d-4bf6-b49d-6069f99389ef" />
 <img width="1156" height="877" alt="Screenshot 2025-12-04 015657" src="https://github.com/user-attachments/assets/46364cc7-7b3b-4215-961b-5793a8b177d1" />
 
 
-## nuts and bolts
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5a7a2698-797e-4760-bec2-2cf6f3b6c495" />
+***
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5e8864b1-1277-46e8-bf96-d398874aa157" />
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/6eec6a27-3ea6-4628-831a-6fd014aa72a1" />
+## NUTS AND BOLTS
 
-## 3D image of space and H- arm linkage
+***
+
+## SPACE AND H-ARM LINKAGE
+
+***
 
 
 
@@ -41,14 +67,27 @@
 
 <img width="1089" height="881" alt="Screenshot 2025-12-04 015345" src="https://github.com/user-attachments/assets/a8b84648-3b1c-4b06-9e8e-5d3f3c7b6ebb" />
 
-# 6.3 Flow Chart
+***
+
+# 6.3 FLOW CHART
 
 
 <img width="853" height="1280" alt="image" src="https://github.com/user-attachments/assets/46a4e6dd-70a0-4aec-a609-373efcad1122" />
 
+
+***
+
+
 # 6.4 CIRCUIT DIAGRAM
 
-# 6.5 Bill of Materials
+<img width="822" height="671" alt="image" src="https://github.com/user-attachments/assets/42b8dbb8-da39-42ae-8bc7-46e33b68c227" />
+
+
+
+***
+
+
+# 6.5 BILL OF MATERIALS (BOM)
 |sl.no| Part Name| Name of the consumable| Specifications |Quantity| Fabrication Process if needed|
 |-------|-----|----|------|----|---|
 |1| Spur gear (Larger)| | 30 teeth, module 1.5, diameter 50mm| 2| Laser cutting / 3d printing
@@ -76,3 +115,5 @@
 
 
 
+
+***
