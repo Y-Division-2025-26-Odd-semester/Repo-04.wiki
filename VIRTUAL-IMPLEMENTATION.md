@@ -10,3 +10,16 @@
 |7| Right side frame plate| Acrylic sheet / aluminium sheet| 175mm*85mm*4mm| 1| Laser cutting and drilling
 |8| H Arm linkage| Acrylic sheet / Nylon sheet| 10.3mm*2mm**30mm+[5mm circular part]|4
 |9| Space linkage| Acrylic sheet / Nylon sheet| 20mm*2mm*160mm+[top part= 20mm*2mm*10mm|4 
+|10| Dc motor| |60 rpm| 1
+|11| breadboard| | half sized|1
+|12|Esp32|||1
+|13|Relay model||5v|1
+|14|Adaptor||12v dc adaptor (2amp or 3amp)|1
+|15|jumper wire||male to female, male to male, female to female|20-30
+|16|diode rectifier||10amp 50v|1
+|17|Resistor|| 10k ohm|1
+|18|Usb microbcable||6foot|1
+|19|N-channel mass fet||60v 30amp|1
+|20|Voltage regulator||5v|1
+|21|Capacitor ceramic||100nF|1
+|22| Electrolytic capacitor||1meuF bar 50volt|1
