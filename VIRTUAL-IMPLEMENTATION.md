@@ -4,8 +4,6 @@
 
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/723e2ec8-0c91-41eb-a5c9-c06f8dcb3d81" />
 
-
-
 ##6.3 Flow Chart
 
 
