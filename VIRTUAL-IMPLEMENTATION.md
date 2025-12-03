@@ -58,6 +58,11 @@
 
 ## SPACE AND H-ARM LINKAGE
 
+<img width="1094" height="744" alt="image" src="https://github.com/user-attachments/assets/fe7d2a36-3756-435e-b831-d18651bc4e32" />
+
+<img width="932" height="667" alt="image" src="https://github.com/user-attachments/assets/02952eaa-1eb1-43ab-b6d4-998edd57e5c0" />
+
+
 ***
 
 
@@ -68,6 +73,17 @@
 <img width="1089" height="881" alt="Screenshot 2025-12-04 015345" src="https://github.com/user-attachments/assets/a8b84648-3b1c-4b06-9e8e-5d3f3c7b6ebb" />
 
 ***
+
+# ASSEMBLY 
+
+<img width="733" height="706" alt="image" src="https://github.com/user-attachments/assets/d0297b5b-4f3c-4556-aa64-953453003a51" />
+
+<img width="532" height="694" alt="image" src="https://github.com/user-attachments/assets/28776849-1096-44e7-bd00-e585493a5d2d" />
+
+<img width="926" height="728" alt="image" src="https://github.com/user-attachments/assets/5a23c5eb-fe42-461c-b5eb-56b5f791380c" />
+
+<img width="721" height="759" alt="image" src="https://github.com/user-attachments/assets/0e899f82-bcfc-469a-8909-ba8fa5674655" />
+
 
 # 6.3 FLOW CHART
 
