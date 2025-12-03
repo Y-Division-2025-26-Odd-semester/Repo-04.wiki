@@ -3,10 +3,18 @@
 ## nots and bolts
 
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/723e2ec8-0c91-41eb-a5c9-c06f8dcb3d81" />
+
 ## Space linkage and H-arm linkage
+
+
 ![WhatsApp Image 2025-12-03 at 23 03 24_4d27e036](https://github.com/user-attachments/assets/d19f5795-3c6a-4438-a9b2-84ac4ef51256)
+
 ## 3D image of space and H- arm linkage
+
+
 <[WhatsApp Image 2025-12-04 at 00 22 46_d5a43da5](https://github.com/user-attachments/assets/addf6be3-af84-494e-9c8a-21df8b75592f)
+
+
 <[WhatsApp Image 2025-12-04 at 00 25 21_8db29a83](https://github.com/user-attachments/assets/dcb64079-4b5e-449a-ae47-a3d19cb45895)
 
 ##6.3 Flow Chart
