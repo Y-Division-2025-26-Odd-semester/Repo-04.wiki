@@ -1,3 +1,18 @@
+# 6.1 2D Modelling of the parts
+
+## nots and bolts
+
+<img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/723e2ec8-0c91-41eb-a5c9-c06f8dcb3d81" />
+
+
+
+##6.3 Flow Chart
+
+
+<img width="853" height="1280" alt="image" src="https://github.com/user-attachments/assets/46a4e6dd-70a0-4aec-a609-373efcad1122" />
+
+
+
 6.5 Bill of Materials
 |sl.no| Part Name| Name of the consumable| Specifications |Quantity| Fabrication Process if needed|
 |-------|-----|----|------|----|---|
@@ -23,3 +38,6 @@
 |20|Voltage regulator||5v|1
 |21|Capacitor ceramic||100nF|1
 |22| Electrolytic capacitor||1meuF bar 50volt|1
+
+
+
