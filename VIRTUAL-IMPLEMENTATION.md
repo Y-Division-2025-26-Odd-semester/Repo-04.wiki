@@ -127,7 +127,9 @@ Middle size gear
 ***
 
 
-##Gears
+## GEARS 
+
+
 <img width="1920" height="1080" alt="Screenshot 2025-12-04 093328" src="https://github.com/user-attachments/assets/3cd31322-5daf-43a4-b607-dcfb45e627ff" />
 
 # ASSEMBLY 
