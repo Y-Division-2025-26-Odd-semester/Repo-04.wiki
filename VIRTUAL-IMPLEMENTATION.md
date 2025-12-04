@@ -158,7 +158,7 @@ Middle size gear
 |19|N-channel mass fet||60v 30amp|1
 |20|Voltage regulator||5v|1
 |21|Capacitor ceramic||100nF|1
-|22| Electrolytic capacitor||1meuF bar 50volt|1
+|22| Electrolytic capacitor||1uF bar 50volt|1
 
 
 
