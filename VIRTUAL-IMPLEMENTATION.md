@@ -115,6 +115,13 @@ Middle size gear
 
 ***
 
+# SUBSYSTEMS
+
+***
+
+##Gears
+<img width="1920" height="1080" alt="Screenshot 2025-12-04 093328" src="https://github.com/user-attachments/assets/3cd31322-5daf-43a4-b607-dcfb45e627ff" />
+
 # ASSEMBLY 
 
 <img width="733" height="706" alt="image" src="https://github.com/user-attachments/assets/d0297b5b-4f3c-4556-aa64-953453003a51" />
