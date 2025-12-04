@@ -28,6 +28,14 @@
 
 ***
 
+## GEARS
+
+<img width="954" height="714" alt="image" src="https://github.com/user-attachments/assets/05a0be65-0082-45f8-8bfd-ac182f9ff4b1" />
+
+
+***
+
+
 
 ## SPACE AND H-ARM LINKAGE
 
