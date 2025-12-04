@@ -57,9 +57,6 @@
 
 ***
 
-
-
-
 ## FRAME
 <img width="1191" height="926" alt="Screenshot 2025-12-04 015645" src="https://github.com/user-attachments/assets/b6f64ccc-368d-4bf6-b49d-6069f99389ef" />
 <img width="1156" height="877" alt="Screenshot 2025-12-04 015657" src="https://github.com/user-attachments/assets/46364cc7-7b3b-4215-961b-5793a8b177d1" />
@@ -76,6 +73,9 @@
 
 <img width="1141" height="894" alt="image" src="https://github.com/user-attachments/assets/369656d4-433e-4fb7-a831-9672c82b34bb" />
 
+<img width="809" height="886" alt="image" src="https://github.com/user-attachments/assets/97067e79-dc46-448b-accd-23b2833f6bb8" />
+
+<img width="826" height="894" alt="image" src="https://github.com/user-attachments/assets/904b7740-a09e-446f-9f52-af65a0bafddd" />
 
 
 ***
