@@ -14,6 +14,14 @@
 
 ***
 
+## DC MOTOR
+
+<img width="526" height="724" alt="image" src="https://github.com/user-attachments/assets/96c1c70f-9eef-4df7-8e2d-3599719ac7bc" />
+
+
+***
+
+
 ## NUTS AND BOLTS
 
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/723e2ec8-0c91-41eb-a5c9-c06f8dcb3d81" />
