@@ -14,14 +14,14 @@
 
 ***
 
-## Nuts and Bolts
+## NUTS AND BOLTS
 
 <img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/723e2ec8-0c91-41eb-a5c9-c06f8dcb3d81" />
 
 ***
 
 
-## Space linkage and H-arm linkage
+## SPACE AND H-ARM LINKAGE
 
 
 ![WhatsApp Image 2025-12-04 at 00 35 25_f77dc527](https://github.com/user-attachments/assets/bde2af26-2337-46c0-ba1b-17fd6dd667a2)
