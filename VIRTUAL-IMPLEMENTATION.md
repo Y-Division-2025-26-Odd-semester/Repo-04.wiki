@@ -72,6 +72,17 @@
 ## GEARS
 
 
+Smaller gear
+<img width="1111" height="875" alt="image" src="https://github.com/user-attachments/assets/bc5d7de5-1680-4e1d-a730-bb53a5c0b8d1" />
+
+Larger gear
+<img width="1099" height="846" alt="image" src="https://github.com/user-attachments/assets/ac5388c3-2773-48ac-b9ad-dafba000f4ec" />
+
+Middle size gear
+<img width="1064" height="882" alt="image" src="https://github.com/user-attachments/assets/1ba1ca04-6a17-456e-9be5-66d76a9dfe89" />
+
+
+
 ***
 
 
