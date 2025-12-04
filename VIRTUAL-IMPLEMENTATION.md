@@ -52,12 +52,12 @@
 
 ***
 
-
-
 # 3D MODELLING OF PARTS
 
 
 ***
+
+
 
 
 ## FRAME
@@ -118,6 +118,14 @@ Middle size gear
 # SUBSYSTEMS
 
 ***
+## FRAME
+
+
+<img width="1142" height="883" alt="image" src="https://github.com/user-attachments/assets/99e470a2-037d-46c5-be77-bc05a5cff444" />
+
+
+***
+
 
 ##Gears
 <img width="1920" height="1080" alt="Screenshot 2025-12-04 093328" src="https://github.com/user-attachments/assets/3cd31322-5daf-43a4-b607-dcfb45e627ff" />
