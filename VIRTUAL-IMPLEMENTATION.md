@@ -132,6 +132,14 @@ Middle size gear
 
 <img width="1920" height="1080" alt="Screenshot 2025-12-04 093328" src="https://github.com/user-attachments/assets/3cd31322-5daf-43a4-b607-dcfb45e627ff" />
 
+
+***
+
+## LINKAGE
+
+<img width="636" height="729" alt="image" src="https://github.com/user-attachments/assets/f9e69e32-40cc-4efc-a0d6-6c4d29192b8d" />
+
+
 # ASSEMBLY 
 
 <img width="733" height="706" alt="image" src="https://github.com/user-attachments/assets/d0297b5b-4f3c-4556-aa64-953453003a51" />
@@ -188,7 +196,7 @@ Middle size gear
 |16|diode rectifier||10amp 50v|1
 |17|Resistor|| 10k ohm|1
 |18|Usb microbcable||6foot|1
-|19|N-channel mosfet||60v 30amp|1
+|19|N-channel mass fet||60v 30amp|1
 |20|Voltage regulator||5v|1
 |21|Capacitor ceramic||100nF|1
 |22| Electrolytic capacitor||1uF bar 50volt|1
