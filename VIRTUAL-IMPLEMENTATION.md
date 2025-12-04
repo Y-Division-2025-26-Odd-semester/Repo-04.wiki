@@ -188,7 +188,7 @@ Middle size gear
 |16|diode rectifier||10amp 50v|1
 |17|Resistor|| 10k ohm|1
 |18|Usb microbcable||6foot|1
-|19|N-channel mass fet||60v 30amp|1
+|19|N-channel mosfet||60v 30amp|1
 |20|Voltage regulator||5v|1
 |21|Capacitor ceramic||100nF|1
 |22| Electrolytic capacitor||1uF bar 50volt|1
