@@ -89,7 +89,7 @@ Voltage = 12V
 Current per motor ≈ 0.8A
 
 
-I(total) = 0.8 * 2 = 1.6A
+I(total) = 0.8 * 1 = 0.8 A
 
 With safety margin,
 
