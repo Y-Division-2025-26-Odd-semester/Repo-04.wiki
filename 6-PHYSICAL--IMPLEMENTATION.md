@@ -15,3 +15,13 @@
 ## Sprint 3
 
 ![WhatsApp Image 2026-01-13 at 8 45 51 AM](https://github.com/user-attachments/assets/4f64d201-e0c7-4eb1-9cf6-65d67c8d89f8)
+
+***
+
+## BOM Sheet
+
+![WhatsApp Image 2026-01-20 at 11 13 39 AM](https://github.com/user-attachments/assets/b6cd22a5-7824-4bcb-9904-69b98cc10be4)
+
+
+
+
