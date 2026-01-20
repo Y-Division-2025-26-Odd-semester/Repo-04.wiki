@@ -82,7 +82,7 @@ POWER SUPPLY REQUIREMENTS:
 
 MOTOR SUPPLY:
 
-Number of motors = 2
+Number of motors = 1
 
 Voltage = 12V
 
